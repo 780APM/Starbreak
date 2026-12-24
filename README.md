@@ -1,5 +1,7 @@
 ![STARBREAK by Morgan](art/banner.svg)
 
+**[Play STARBREAK in your browser](https://780apm.github.io/Starbreak/)**
+
 A single-screen arcade shooter by [Morgan · @780APM](https://github.com/780APM). Dodge incoming fire, chain kills and punch a hole through the fleet with a charged pulse.
 
 **[Download the game](https://github.com/780APM/Starbreak/raw/refs/heads/main/index.html)** and open the saved HTML file in a browser. Everything runs offline, including the original synthwave loop and sound effects.
